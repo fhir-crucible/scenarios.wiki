@@ -2,7 +2,9 @@
 * **When:** April 5-7, 2016
 * **Where:** The MITRE Corporation, 202 Burlington Rd., Bedford, MA
 
-### Roles
+### [Roles](https://github.com/fhir-crucible/scenarios/wiki/Scenario-1:-John-Proctor-(Roles))
+
+[Role Details](https://github.com/fhir-crucible/scenarios/wiki/Scenario-1:-John-Proctor-(Roles))
 
 | Role                        | Participants  |
 | --------------------------- |         -----:|
