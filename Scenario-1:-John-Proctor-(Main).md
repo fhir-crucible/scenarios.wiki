@@ -4,8 +4,6 @@
 
 ### [Roles](https://github.com/fhir-crucible/scenarios/wiki/Scenario-1:-John-Proctor-(Roles))
 
-[Role Details](https://github.com/fhir-crucible/scenarios/wiki/Scenario-1:-John-Proctor-(Roles))
-
 | Role                        | Participants  |
 | --------------------------- |         -----:|
 | [Hospital](https://github.com/fhir-crucible/scenarios/wiki/Scenario-1:-John-Proctor-(Roles)#hospital)                    |               |
