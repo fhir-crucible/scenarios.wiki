@@ -5,4 +5,5 @@ The exercise will focus on managing the data associated with a patient's dischar
 
 Participants will engage in a three-day on-site session on the MITRE Bedford, MA campus aimed at bringing together FHIR tools and clinical processes to explore the transition of care clinical scenario.
 
-## Links
+## Scenarios
+1. [John Proctor - Hospitalization with Myocardial Infarction](https://github.com/fhir-crucible/scenarios/wiki/Scenario-1:-John-Proctor-(Main))
