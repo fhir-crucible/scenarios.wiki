@@ -11,7 +11,7 @@ Participants will engage in a three-day on-site session on the MITRE Bedford, MA
 * **When:** April 5-7, 2016
 * **Where:** The MITRE Corporation, 202 Burlington Rd., Bedford, MA
 
-### Next Steps
+### Roles
 We are currently aligning participants with various roles in the scenario. The following are the currently identified roles.
 
 | Role                        | Participants  |
