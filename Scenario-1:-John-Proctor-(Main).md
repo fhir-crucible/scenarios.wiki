@@ -8,11 +8,11 @@
 
 | Role                        | Participants  |
 | --------------------------- |         -----:|
-| Hospital                    |               |
-| PCP Office                  |               |
-| Health Information Exchange |               |
-| Nursing Home                |               |
-| Home Health Agency          |               |
+| [Hospital](https://github.com/fhir-crucible/scenarios/wiki/Scenario-1:-John-Proctor-(Roles)#hospital)                    |               |
+| [PCP Office](https://github.com/fhir-crucible/scenarios/wiki/Scenario-1:-John-Proctor-(Roles)#pcp-office)                  |               |
+| [Health Information Exchange](https://github.com/fhir-crucible/scenarios/wiki/Scenario-1:-John-Proctor-(Roles)#health-information-exchange) |               |
+| [Nursing Home](https://github.com/fhir-crucible/scenarios/wiki/Scenario-1:-John-Proctor-(Roles)#nursing-home)                |               |
+| [Home Health Agency](https://github.com/fhir-crucible/scenarios/wiki/Scenario-1:-John-Proctor-(Roles)#nursing-home)          |               |
 
 ### [Discharge Summary](https://github.com/fhir-crucible/scenarios/wiki/Scenario-1:-John-Proctor-(Discharge Summary))
 
