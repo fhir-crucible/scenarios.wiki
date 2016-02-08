@@ -1,14 +1,4 @@
 ### Roles
-We are currently aligning participants with various roles in the scenario. The following are the currently identified roles.
-
-| Role                        | Participants  |
-| --------------------------- |         -----:|
-| Hospital                    |               |
-| PCP Office                  |               |
-| Health Information Exchange |               |
-| Nursing Home                |               |
-| Home Health Agency          |               |
-
 #### Hospital
 The hospital is responsible for the initial treatment of the patient through the generation of the discharge summary. This includes:
 * Establishing a medical record for a new patient
