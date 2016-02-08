@@ -14,6 +14,10 @@
 | Nursing Home                |               |
 | Home Health Agency          |               |
 
+### [Scenario Details](https://github.com/fhir-crucible/scenarios/wiki/Scenario-1:-John-Proctor-(Details))
+
+### [Discharge Summary](https://github.com/fhir-crucible/scenarios/wiki/Scenario-1:-John-Proctor-(Discharge Summary))
+
 ### Sequence Diagram
 Dynamic link: http://bit.ly/20Py28s  
 Static link: http://bit.ly/23RDR86  
